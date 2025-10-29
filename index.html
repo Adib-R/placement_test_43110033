@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="main-header">
+    <h1>💼 Personal Finance Tracker</h1>
+    <div class="date-info" id="date-info"></div>
+  </header>
+
+  <main class="dashboard">
+    <section class="card form-section">
+      <h2>Add New Expense</h2>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Expense Name</label>
+          <input type="text" id="expense-name" placeholder="Enter expense name">
+        </div>
+
+        <div class="form-group">
+          <label>Amount (in $)</label>
+          <input type="number" id="expense-amount" placeholder="Enter amount">
+        </div>
+
+        <div class="form-group">
+          <label>Category</label>
+          <select id="expense-category">
+            <option value="">Select category</option>
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Generals</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Date of Purchase</label>
+          <input type="date" id="expense-date">
+        </div>
+      </div>
+      <button id="add-btn">➕ Add Expense</button>
+    </section>
+
+    <section class="card expense-list-section">
+      <h2>Expense History</h2>
+      <ul id="expense-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Personal Finance Tracker | Designed by ADIB</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
